@@ -1,0 +1,6 @@
+pefile
+angr
+capstone
+torch
+torch-geometric
+ipykernel

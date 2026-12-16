@@ -12,11 +12,11 @@ For our senior design capstone, we are creating a graph neural network to help c
 
 ### Github Folder Setup
 
-'AE_Extraction_Scripts/' folder:
+[`AE_Extraction_Scripts/`](./AE_Extraction_Scripts/) folder:
 - Maintained by Will Wotherspoon. 
 - Contains all AE crafting/extraction scripts.
 
-'Feature_Extraction/' folder:
+[`Feature_Extraction/`](./feature_extraction/) folder:
 - Maintained by Bigyan Karki.
 - Contains all Feature extraction scripts and extracted samples.
 

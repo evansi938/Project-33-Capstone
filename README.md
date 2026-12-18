@@ -20,14 +20,17 @@ For our senior design capstone, we are creating a graph neural network to help c
 - Maintained by Bigyan Karki.
 - Contains all Feature extraction scripts and extracted samples.
 
-'Neural_Network/' folder:
+[`Neural_Network/`](./Neural_Network/) folder:
 - Maintained by Isabella Evans.
 - Contains the main GAT.
 
-'Comparison_Models/' folder:
+[`Comparison_Models/`](./Comparison_Models/) folder:
 - Contains comparison models to test against our main model.
 - VGG Model created by Isabella Evans.
 - MalConv Model created by Bigyan Karki.
+
+[`Set_Split/`](./Set_Split/) folder:
+- Contains the .csv splits for the DikeDataset and PEMML dataset.
 
 ### Timeline
 

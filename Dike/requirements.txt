@@ -1,0 +1,12 @@
+pefile
+angr
+capstone
+torch
+torch-geometric
+ipykernel
+
+pandas
+scikit-learn
+
+# Detect It Easy (diec) is installed separately. Add diec to PATH.
+# https://github.com/horsicq/DIE-engine/releases
